@@ -1,4 +1,4 @@
-# Mr. Mr. Mappy Start Up Guide
+# Foraging-Map SetUp Guide
 
 ### 1. Branch Specification
 1. **master branch** is for **Typescript** project. Visual Studio project file is uploaded together. To use Typescript version, install Visual Studio 2013 (Community version is possible), and install Typescript through [http://www.typescriptlang.org/](http://www.typescriptlang.org/). Also you might want to install Web Essentials through [http://vswebessentials.com/](http://vswebessentials.com/).
