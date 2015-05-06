@@ -10,6 +10,7 @@
 3. Once you finish installing Apache/MySQL/PHP, check which directory is your web root directory. We will call this directory as [HOST]. The default [HOST] location in Windows environment is **C:\xampp\htdocs\** .
 4. Enable Wifi-Hotspot of a laptop. (I discourage using router since most of router has firewall, so if you don't setup router separately, sensor cannot send any signal into a laptop server.)
 5. Check ip address of a laptop server. In Windows environment, open command (cmd) and type **ipconfig**. Find IPv4 adress under wireless adapter Wi-Fi section. That will be your host address, and you need to assign host address into a sensor so that the sensor can find the server. ex> If the IPv4 is 123.213.36.47, then you might have to pass this address to sensor: **http://123.213.36.47/foraging/core/php/createBend.php?sid=BS001&value=50** (sid is sensor id, and value is sensor value)
+6. Check [https://github.com/PublicDesignWorkshop/Foraging-Sensor](https://github.com/PublicDesignWorkshop/Foraging-Sensor) for more information about setting sensor.
 
 ### 3. Program Setup
 1. Download or clone master branch. You can see **[DIR]/foragingmap/** folder which has 'index.html' file and other folders, such as 'content', 'core', 'favicons', etc. This is your root folder of application.
