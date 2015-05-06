@@ -15,7 +15,7 @@
 8. When the basic setup is done, I seriously recommend you to **delete** '_createdatabase.php', '_dropdatabase.php', and '_mappy.sql' under [HOST]/mr.mappy/core/php/ folder. Since those files can manipulate server data easily, it's better idea to remove from your server.
 
 ### 3. Program Structure
-![Mr. Mappy Class Diagram](https://github.com/captainwhale52/Mr.Mappy/blob/master/mr.mappy/mr_mappy_diagram.jpg)
+![Mr. Mappy Class Diagram](https://github.com/PublicDesignWorkshop/Foraging-Map/blob/master/foragingmap/Foragingmap%20Class%20Diagram.jpg)
 
 ### 4. Useful Reference
 1. [http://backbonejs.org/](http://backbonejs.org/) - Ajax communication between client and server performed through backbone.js structure.
